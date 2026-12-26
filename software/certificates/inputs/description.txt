@@ -1,0 +1,9 @@
+Each fixed input is one UTF-8 JSON object. The complete ordered sets of
+labels are 1-i-j, 2-i-j and 4-i-j for 0 <= i <= j < 6, and 1-ijk,
+2-ijk and 4-ijk for 0 <= i <= j <= k < 6. The leading integer is the
+relative price parameter r. Every value is a pair [primal, dual].
+Each side is a nonempty array of [index, coefficient] entries in strict
+index order. Coefficients are positive reduced rationals as strings.
+Numerators and denominators have at most 16 digits. Omission means zero.
+Both dimensions are computed from the finite experiment before checking.
+Tuple order fixes the slots. Repeated frame indices have their own fields.

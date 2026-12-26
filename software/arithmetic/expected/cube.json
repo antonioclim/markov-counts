@@ -1,0 +1,23 @@
+{
+  "radii": [1, 2, 3, 7, 17, 32, 65536],
+  "filtered_counts": [12, 19, 23, 33, 44, 54, 170],
+  "largest_cube_coefficients": 3449,
+  "largest_cube_digest": "3ebf557edddbb27b60ff7707ce2e4c2bccfe0f94953976474801bdc8f31615de",
+  "unit_cube_all_representatives": 13,
+  "unit_cube_scores": {
+    "pairs": 78,
+    "over_quarter": 9,
+    "first": [[0, 1, -1], [1, -1, 0]],
+    "first_bounds": [339469822710004609, 339469822710004610],
+    "second": [[0, 1, 0], [1, 0, 0]],
+    "second_bounds": [309710122022522341, 309710122022522342]
+  },
+  "largest_cube_scores": {
+    "pairs": 14365,
+    "over_quarter": 96,
+    "first": [[2, -2, -1], [3, -1, -4]],
+    "first_bounds": [405421298049277844, 405421298049277845],
+    "second": [[1, -3, 2], [1, 1, -3]],
+    "second_bounds": [397795349837890520, 397795349837890521]
+  }
+}
