@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the software version used for your calculations. See RIGHTS.md for the licence of each component."
+title: "Finite checks for minimax coding of Markov transition counts with quantised side information"
+version: "1.0.0"
+authors:
+  - family-names: Clim
+    given-names: Antonio
+    affiliation: Bucharest University of Economic Studies
+    orcid: "https://orcid.org/0000-0003-4745-0431"
+    email: antonio.clim@csie.ase.ro
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - source coding
+  - side information
+  - Markov transition counts
+  - quantisation
+  - finite verification
+abstract: >-
+  Finite examples of table coding with quantised side information.
+  The programs verify a complete zero-error decoder, precision-dependent
+  counts, arithmetic witnesses and certificates for interval designs.
