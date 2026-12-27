@@ -2,9 +2,13 @@
 
 **Antonio Clim** · Bucharest University of Economic Studies · Version 1.0.0
 
+[![Version 1.0.0, DOI 10.5281/zenodo.25667868](https://zenodo.org/badge/DOI/10.5281/zenodo.25667868.svg)](https://doi.org/10.5281/zenodo.25667868)
+
 A sender keeps the transition counts of a Markov path. The receiver knows a statistic of two-step returns. Two paths can have the same transition table and different return counts. How can the sender encode the table without observing the receiver’s label?
 
 The programs reproduce finite examples for *Minimax coding of Markov transition counts with quantised side information*. They include a complete decoder for a small instance, exact arithmetic checks and independently verifiable certificates for two families of interval designs.
+
+To reproduce these calculations, use the [Zenodo archive for version 1.0.0](https://doi.org/10.5281/zenodo.25667868) and cite the [software version](CITATION.md). The [concept DOI](https://doi.org/10.5281/zenodo.25667867) covers all versions.
 
 ## Start with two paths
 

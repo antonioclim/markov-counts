@@ -1,17 +1,25 @@
 cff-version: 1.2.0
 type: software
-message: "Please cite the software version used for your calculations. See RIGHTS.md for the licence of each component."
+message: >-
+  Cite version 1.0.0 for the calculations in this archive.
+  MIT applies to the Python files and Git configuration. CC BY 4.0 applies
+  to the original documentation, citation metadata, synthetic data, results
+  and manifests to the extent protected. See RIGHTS.md for details.
 title: "Finite checks for minimax coding of Markov transition counts with quantised side information"
 version: "1.0.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25667868"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25667867"
+    description: "Concept DOI for all versions of this software."
+repository-code: "https://github.com/antonioclim/markov-counts"
 authors:
   - family-names: Clim
     given-names: Antonio
     affiliation: Bucharest University of Economic Studies
     orcid: "https://orcid.org/0000-0003-4745-0431"
     email: antonio.clim@csie.ase.ro
-license:
-  - MIT
-  - CC-BY-4.0
 keywords:
   - source coding
   - side information

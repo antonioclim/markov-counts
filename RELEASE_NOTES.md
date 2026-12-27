@@ -2,6 +2,10 @@
 
 This edition brings together the finite coding, precision, arithmetic and interval-design experiments for three-state Markov chains. Each input is included. The full replay produces nine files, one of which lists SHA-256 digests of the other eight.
 
+## Archived distribution
+
+[Zenodo version 1.0.0](https://doi.org/10.5281/zenodo.25667868) contains the code, inputs and reference outputs in `markov-counts-1.0.0.zip`. The [citation guide](CITATION.md) gives the reference for this version.
+
 ## Reproducibility
 
 - Exhaustive decoding covers all 2,187 paths at length five.
