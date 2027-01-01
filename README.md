@@ -1,49 +1,53 @@
-# Finite checks for minimax coding of Markov transition counts with quantised side information
+# Finite checks for minimax coding of Markov transition counts with lag-two side information
 
-**Antonio Clim** · Bucharest University of Economic Studies · Version 1.0.0
+**Antonio Clim · Version 2.0.0**
 
-[![Version 1.0.0, DOI 10.5281/zenodo.25667868](https://zenodo.org/badge/DOI/10.5281/zenodo.25667868.svg)](https://doi.org/10.5281/zenodo.25667868)
-
-A sender keeps the transition counts of a Markov path. The receiver knows a statistic of two-step returns. Two paths can have the same transition table and different return counts. How can the sender encode the table without observing the receiver’s label?
-
-The programs reproduce finite examples for *Minimax coding of Markov transition counts with quantised side information*. They include a complete decoder for a small instance, exact arithmetic checks and independently verifiable certificates for two families of interval designs.
-
-To reproduce these calculations, use the [Zenodo archive for version 1.0.0](https://doi.org/10.5281/zenodo.25667868) and cite the [software version](CITATION.md). The [concept DOI](https://doi.org/10.5281/zenodo.25667867) covers all versions.
+How much can the order of visits help an encoder when the receiver already has a count of returns after two steps? This distribution gives finite examples, exact arithmetic and reproducible checks for that question. A second comparison asks how the answer changes when both parties can use the same random choice of a coding rule.
 
 ## Start with two paths
 
-Use Python 3.10 or later. Run the following commands at the root of an unmodified copy. On Windows, replace `python3` with `py -3` if you use the Python launcher.
+Use Python 3.10 or later with its standard library. The programs require no installation of packages, external data, network connection or random seed. Extract the entire archive into an empty directory, preserving the hidden file `.gitattributes`. Open a terminal in the directory containing this file.
 
 ```sh
-python3 -IBS check.py
-python3 -IBS examples/paths.py
-python3 -IBS check.py --replay
+python3 -IBS examples/lag_two.py
+python3 -IBS examples/lag_two.py 1121 2111
 ```
 
-The example sends message **18** on both paths. The receiver uses label 2 on one path and 4 on the other and reconstructs the same nine counts each time. The full replay rejects 138 negative test cases and compares nine output files byte for byte against [the reference results](results/SHA256SUMS.txt). It needs a writable temporary directory and leaves the distribution unchanged.
+The first command gives the same sorted edges for both paths, yet the weighted labels are 282 and 543. The second illustrates two four-letter words that distinguish the two shared rules. To try other paths, supply one or more strings of at least three digits from 1, 2 and 3.
 
-## Inspect the evidence
-
-| Question | Experiment | Evidence to inspect |
-| --- | --- | --- |
-| How many messages suffice at length five? | [Coding](software/coding/README.md) | [Decoder](results/decoder.csv) for 825 used label–message pairs. All 2,187 paths decode without error. The largest fibre forces 249 symbols and the construction attains this bound. |
-| How does a grid affect the count? | [Precision](software/precision/README.md) | [Nineteen rows](results/factor.csv) at length 4,096. The finite factor is distinct from an optimal alphabet size. |
-| Which arithmetic comparisons are exact? | [Arithmetic](software/arithmetic/README.md) | [Witnesses](results/arithmetic.json) include cube boundaries, tie cases and a change of one fractional bit. |
-| What changes when repeated tilts are excluded? | [Certificates](software/certificates/README.md) | [Costs and thresholds](results/certificates.json) on 243 words. With six choices, 96 of the 216 ordered triples have infinite cost under exclusion, exceeding a quarter of the total. |
-| Which examples depend on the law or the label? | [Examples](software/examples/README.md) | [Small cases](results/examples.json) and the [negative checks](results/negative_tests.json) expose the conventions used. |
-
-Run `python3 -IBS examples/thresholds.py` to read the triple-design results. Each row gives the pool size, ratio, fraction of infinite costs, original threshold and threshold with repeated physical tilts excluded. The latter threshold is finite for the pool of 16.
-
-## Reproduce or extend
-
-For the shorter run, use `python3 -IBS software/verify.py` and expect 108 negative checks. To retain fresh outputs, use a new sibling directory.
+## Reproduce the results
 
 ```sh
-python3 -IBS software/verify.py --certificates --output ../verified-results
+python3 -IBS verify.py
+python3 -IBS verify.py --replay
 ```
 
-The [software guide](software/README.md) describes the inputs, tests and expected records. The [reproduction protocol](REPRODUCING.md) explains how to distinguish a changed input from an implementation error. No third-party package, network connection or optimisation solver is required.
+On Windows with the Python launcher, use the following commands in PowerShell.
 
-The 63 pair and 168 triple certificates establish the costs of specified linear relaxations. The finite cut construction permits repeated tilts. The exclusion test recomputes thresholds and selections only. The preferred-table constraint and the absence of the full diameter grid also distinguish these experiments from the general construction in Theorem 4.7. The finite calculations do not prove the asymptotic results.
+```powershell
+py -3 -IBS examples/lag_two.py
+py -3 -IBS verify.py
+py -3 -IBS verify.py --replay
+```
 
-[Citation](CITATION.md) · [Machine-readable metadata](CITATION.cff) · [Rights](RIGHTS.md) · [Release notes](RELEASE_NOTES.md)
+A successful run finishes with `PASS` and exit code zero. The quick check verifies the inventory and the 26 digests in `SHA256SUMS.txt`, inspects the recorded assignments against the source and checks selected identities. It does not rerun the six calculations. The manifest excludes itself. Use a trusted external archive digest to establish the integrity of the whole copy.
+
+With `--replay`, the verifier also runs all six programs, the example and the independent support calculation in both normal and optimised modes. It checks each regenerated JSON file against its stored bytes. Only CRLF in captured standard output is converted to LF. Keep stored files in their original LF form. Each of the 32 lines beginning with `Rejected` reports an expected failure of a deliberately altered program.
+
+The verifier expects exactly 27 files and the documented directories. It ignores a root Git administration entry. Redirect logs and experimental results outside the directory. Use a separate working copy for changes and keep the original as a reference.
+
+## Explore the calculations
+
+| Question | Where to start |
+| --- | --- |
+| What does the receiver observe? | [Model, inputs and algorithms](docs/experiments.md) |
+| What do the numerical bounds mean? | [Reading the results](docs/results.md) |
+| How can I repeat a single calculation? | Run e.g. `python3 -IBS src/certificate.py` and compare standard output with [the reference](results/certificate.json). |
+| How are attainable observations checked independently? | Run `python3 -IBS tests/independent_check.py`. |
+| How do I reproduce the earlier uniform example? | [Release history](RELEASE_NOTES.md) |
+
+The calculations check finite statements and coefficients used in analytical arguments. Uniform conclusions over a continuum of kernels or over unbounded lengths require the proofs. No separate manuscript files are needed to run the software.
+
+## Citation and reuse
+
+See [CITATION.md](CITATION.md) for the two versions and [CITATION.cff](CITATION.cff) for machine-readable metadata. The code is under MIT. The original documentation, reference data and results are under CC BY 4.0 where protected. See [RIGHTS.md](RIGHTS.md) for attribution and scope.

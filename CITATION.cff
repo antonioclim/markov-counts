@@ -1,32 +1,27 @@
 cff-version: 1.2.0
 type: software
+title: "Finite checks for minimax coding of Markov transition counts with lag-two side information"
+version: "2.0.0"
 message: >-
-  Cite version 1.0.0 for the calculations in this archive.
-  MIT applies to the Python files and Git configuration. CC BY 4.0 applies
-  to the original documentation, citation metadata, synthetic data, results
-  and manifests to the extent protected. See RIGHTS.md for details.
-title: "Finite checks for minimax coding of Markov transition counts with quantised side information"
-version: "1.0.0"
-date-released: "2026-12-27"
-doi: "10.5281/zenodo.25667868"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25667867"
-    description: "Concept DOI for all versions of this software."
-repository-code: "https://github.com/antonioclim/markov-counts"
+  Cite the version used for your calculations. See CITATION.md for the source
+  of the two example paths. MIT applies to the software and Git configuration.
+  CC BY 4.0 applies to original documentation, metadata and results as specified
+  in RIGHTS.md.
 authors:
   - family-names: Clim
     given-names: Antonio
     affiliation: Bucharest University of Economic Studies
     orcid: "https://orcid.org/0000-0003-4745-0431"
     email: antonio.clim@csie.ase.ro
+repository-code: "https://github.com/antonioclim/markov-counts"
 keywords:
-  - source coding
-  - side information
   - Markov transition counts
-  - quantisation
-  - finite verification
+  - lag-two coincidences
+  - side information
+  - minimax coding
+  - shared randomness
 abstract: >-
-  Finite examples of table coding with quantised side information.
-  The programs verify a complete zero-error decoder, precision-dependent
-  counts, arithmetic witnesses and certificates for interval designs.
+  Exact finite calculations compare encoders that observe a path with
+  encoders that observe its transition counts. The programs enumerate
+  decoding conflicts, evaluate losses under stationary kernels and
+  count attainable observations at lengths up to 47 transitions.

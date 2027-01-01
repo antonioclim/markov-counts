@@ -1,0 +1,15 @@
+{
+  "dictionary": {
+    "distinct_labeled_graphs": 647,
+    "graphs": 19607,
+    "unique_decodings": 162468
+  },
+  "mixed_radix": 9837,
+  "ratios": {
+    "admissible_perturbations": 54,
+    "broken_exponent_rejected": 58968,
+    "prefixes": 6552,
+    "quotient_identities": 58968
+  },
+  "thresholds_and_perturbed_row": 249899
+}

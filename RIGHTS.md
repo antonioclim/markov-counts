@@ -1,15 +1,15 @@
 # Rights and attribution
 
-Copyright © 2026 Antonio Clim for the original material in this distribution.
+Copyright © 2027 Antonio Clim for the original material in version 2.0.0.
 
-The following terms apply to the indicated components of the authorised distribution. They are cumulative across components. The two licences are not alternatives for the same file.
-
-| Component | Terms |
+| Component | Applicable terms |
 | --- | --- |
-| Python files, including comments and docstrings, and Git configuration | [MIT](LICENSES/MIT.txt) |
-| Original prose, citation metadata, synthetic inputs, stored reference data, generated results and manifests, to the extent protected | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
-| Licence texts | Retained under the terms of their respective publishers |
+| All Python source, including examples, tests, comments and docstrings, and `.gitattributes` | [MIT](LICENSES/MIT.txt) |
+| Original Markdown, citation metadata, version and checksum files, constructed data and generated JSON results, to the extent protected | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) |
+| Licence texts | Terms of the respective publishers |
 
-Retain the copyright and permission notice with copies or substantial portions of the software. For material under CC BY 4.0, credit Antonio Clim and the work, identify the source, link to [the licence](https://creativecommons.org/licenses/by/4.0/) and indicate changes. See [Citation](CITATION.md) for the title and version. No endorsement is implied.
+The licences cover different components. Keep the copyright and permission notice with copies or substantial portions of the software. For material covered by CC BY 4.0, credit Antonio Clim, give the title and source, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate changes. See [Citation](CITATION.md).
 
-The inputs are constructed examples. No third-party dataset, interpreter, mathematical typesetting package, article, figure or font is distributed here. The licence statement does not extend to independently published material or restrict uses of facts and mathematical results that do not require permission.
+The example paths `1121121` and `1112121` and their common table are drawn from Antonio Clim, *Finite checks for minimax coding of Markov transition counts with quantised side information*, version 1.0.0, © 2026 Antonio Clim, [Zenodo](https://doi.org/10.5281/zenodo.25667868). The original example data are credited under CC BY 4.0. The paths are unchanged. Version 2.0.0 evaluates their lag-two counts with weights (141, 120, 1880) and reports the resulting labels. The licences and notices of the earlier distribution remain with that version.
+
+All inputs are constructed. No article, third-party dataset, figure, font, interpreter or external package is included. These terms apply only to the material distributed here. They impose no restrictions on mathematical facts or other material for which permission is unnecessary.

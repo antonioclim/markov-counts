@@ -1,0 +1,25 @@
+{
+  "bands": {
+    "matching_offsets": 1767203,
+    "queries": 61056,
+    "three_cell_examples": 648,
+    "wrong_sign": 40989
+  },
+  "contexts": {
+    "3": {
+      "contexts": 81,
+      "final_choices": 486,
+      "norm": 5
+    },
+    "4": {
+      "contexts": 256,
+      "final_choices": 6144,
+      "norm": 7
+    },
+    "5": {
+      "contexts": 625,
+      "final_choices": 37500,
+      "norm": 9
+    }
+  }
+}

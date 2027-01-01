@@ -1,16 +1,14 @@
-# Version 1.0.0
+# Release notes
 
-This edition brings together the finite coding, precision, arithmetic and interval-design experiments for three-state Markov chains. Each input is included. The full replay produces nine files, one of which lists SHA-256 digests of the other eight.
+## 2.0.0
 
-## Archived distribution
+This major version studies how access to the order of states changes the number of messages needed to reconstruct a transition table. It also examines a distinct comparison between deterministic coding and coding with shared randomness.
 
-[Zenodo version 1.0.0](https://doi.org/10.5281/zenodo.25667868) contains the code, inputs and reference outputs in `markov-counts-1.0.0.zip`. The [citation guide](CITATION.md) gives the reference for this version.
+- The worked example keeps the two paths from version 1.0.0 and evaluates their weighted coincidence counts.
+- Six programs generate exact reference records. An additional calculation based on runs of alternating positions checks the number of attainable observations at every length from 1 to 47 transitions.
+- The verifier checks the file inventory, compares fresh calculations with the reference records and exercises 32 deliberate errors. It distinguishes counts of label assignments from counts of distinct labelled graphs.
+- Source, examples, results and independent tests are in separate directories. The command line, model parameters and JSON fields differ from those in version 1.0.0.
 
-## Reproducibility
+## Reproducing earlier results
 
-- Exhaustive decoding covers all 2,187 paths at length five.
-- The precision grid covers 19 steps, with eight integer counts at each step.
-- The arithmetic checks include boundary cases and examples rejected by the full cube constraint.
-- The interval-design checks verify 63 pair and 168 triple certificates. The output retains the case where excluding repeated tilts leaves no finite threshold under the stated budget.
-
-The programs validate the supplied finite instances. Extending an input family requires a corresponding justification of the bounds and new independent checks. The results do not establish an asymptotic threshold for a finite sample.
+Use the [1.0.0 release](https://github.com/antonioclim/markov-counts/releases/tag/v1.0.0) or its [Zenodo archive](https://doi.org/10.5281/zenodo.25667868) for the uniform example, the zero-error decoder, quantised records, interval designs and the corresponding negative controls. Follow the instructions in that archive. The two versions answer different questions and their numerical outputs cannot be interchanged.

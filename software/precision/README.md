@@ -1,9 +1,0 @@
-# Finite factor in Theorem 2
-
-Take t³ = 2, t positive, and masses proportional to (1, 1/t, 1/t²). Write b for the reciprocal vector after normalising the masses. The doubled coefficients of b in the basis (1, t, t²) are the rows (2,1,1), (2,2,1) and (2,2,2). Normalisation matters at a fixed width.
-
-At T = 4096 and u = 1 the radii are 64s for s = 1,…,8. For each k = 0,…,18 take h = 2⁻ᵏ/T, hence β = 1 + k/12. At each radius count points in the closed cube and the closed slab |b·z| ≤ 2⁻ᵏ. Weight each count by 1/s², sum and divide by the count at 64. Use rational arithmetic throughout. For h = 0 independence over the rationals leaves just the origin. The exact-observation comparison is the sum of 1/s² for these eight indices.
-
-The first coefficient exceeds two. For each pair of other coordinates there can be at most one qualifying first coordinate. A dyadic interval isolates the cubic root, and the algorithm tests the nearest candidate using a conservative integer error bound. In scaled units each coefficient error is below 11 times the dyadic scale. The full residual error is bounded by 33 times the product of radius and scale. The uniqueness check includes that error. Any undecided inequality is resolved by the sign of the algebraic norm of a + bt + ct², equal to a³ + 2b³ + 4c³ − 6abc. The other embeddings are conjugate, so this sign is exact. At k = 0 both (2,0,−1) and its negative are on the boundary and must be retained. Small boxes of radii 1 to 6 are checked by direct enumeration.
-
-In factor.csv the column F is the exact normalised sum and A1 through A8 are the component counts. The separate limiting_exponent column evaluates the expression in Section III for a sequence of lengths at fixed β. It is not estimated from these counts. A finite ratio can rise even when all counts decrease, as happens from k = 12 to 13. This does not imply a corresponding increase in an optimal message budget.
